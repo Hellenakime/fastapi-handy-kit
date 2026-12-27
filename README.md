@@ -4,10 +4,7 @@ fastapi project
 <!-- docs:contributing:703b882a -->
 ## Contributing
 
-Contributions are welcome; small, well described changes are easiest to review.
+The project follows the usual fork and pull request workflow.
 
-fastapi project
-
-- Keep the change focused on one problem.
-- Describe how the change was tested.
+- Open an issue for larger changes first.
 <!-- /docs:contributing:703b882a -->
